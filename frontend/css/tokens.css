@@ -1,0 +1,91 @@
+/* ===========================================================
+   BRUNO CONVERTER — DESIGN TOKENS
+   Paleta: grafite técnico + acento âmbar-conversão
+   =========================================================== */
+:root {
+  /* --- Cor: modo escuro (padrão) --- */
+  --bg: #12151A;
+  --bg-elevated: #171B22;
+  --surface: #1A1F27;
+  --surface-hover: #212733;
+  --border: #262D3A;
+  --border-soft: #1E2430;
+
+  --text-primary: #E8EAED;
+  --text-secondary: #8A93A3;
+  --text-muted: #5B6373;
+
+  --accent: #FF8A3D;
+  --accent-soft: #FFB37A;
+  --accent-bg: rgba(255, 138, 61, 0.12);
+
+  --success: #3DDC97;
+  --success-bg: rgba(61, 220, 151, 0.12);
+  --danger: #FF5F5F;
+  --danger-bg: rgba(255, 95, 95, 0.12);
+  --info: #5FA8FF;
+
+  /* --- Tipografia --- */
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.875rem;
+  --fs-2xl: 2.5rem;
+  --fs-3xl: 3.25rem;
+
+  /* --- Espaçamento --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 6rem;
+
+  /* --- Raio & sombra --- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.25);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.35);
+  --shadow-glow: 0 0 0 1px var(--border), 0 12px 32px rgba(0,0,0,0.4);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 72px;
+}
+
+/* --- Tema claro --- */
+[data-theme="light"] {
+  --bg: #F7F7F5;
+  --bg-elevated: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-hover: #F0F0EE;
+  --border: #E3E3DF;
+  --border-soft: #ECECE8;
+
+  --text-primary: #17191C;
+  --text-secondary: #5B6068;
+  --text-muted: #8B8F96;
+
+  --accent-bg: rgba(255, 138, 61, 0.1);
+  --success-bg: rgba(31, 168, 111, 0.1);
+  --danger-bg: rgba(224, 62, 62, 0.1);
+
+  --shadow-glow: 0 0 0 1px var(--border), 0 12px 32px rgba(0,0,0,0.06);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
